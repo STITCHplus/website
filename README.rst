@@ -3,7 +3,7 @@
 
 This repository has moved to Codeberg.
 
-<https://codeberg.org/KBNLresearch/KBResearch_nl_legacy_website>
+<https://codeberg.org/KBNLresearch/STITCHplus/src/branch/main/KBResearch_nl_legacy_website>
 
 ==
 
